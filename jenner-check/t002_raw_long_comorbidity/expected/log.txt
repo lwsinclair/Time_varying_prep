@@ -1,0 +1,67 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to MAX.
+NOTE: DATA cohort_baseline
+
+
+NOTE: Wrote cohort_baseline (50 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_claims
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Read 10 rows from cohort_baseline.
+NOTE: Wrote raw_claims (110 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw_claims
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 110 rows from raw_claims.
+NOTE: Wrote raw_claims (100 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA shell
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Read 17 rows from cohort_baseline.
+NOTE: Wrote shell (107 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_int
+
+
+NOTE: Read 100 rows from raw_claims.
+NOTE: Wrote raw_int (100 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw_int
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from raw_int.
+NOTE: Wrote raw_int (100 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA raw_long
+
+NOTE: Stream 1 processed 107 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 100 rows, max BY-group size: 11 (O(1) memory verified)
+
+NOTE: Wrote raw_long (107 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=raw_long
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT completed: 15 observations printed, 7 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_htn.spec.json
+NOTE: ODS plot written: freq_cv.spec.json
+NOTE: ODS plot written: freq_ckd.spec.json
+NOTE: PROC FREQ statement used.

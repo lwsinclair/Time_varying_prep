@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-14T12:58:38.354825Z",
+  "_captured_run_id": "r_019ec63674be769388f3d7448d66f576",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cohort_baseline (50 rows, 3 columns).",
+    "NOTE: PROC PRINT data=cohort_baseline",
+    "NOTE: PROC PRINT completed: 10 observations printed, 3 variables",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

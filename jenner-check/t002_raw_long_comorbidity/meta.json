@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_raw_long_comorbidity",
+  "source_file": "time_varying__prep_02282026.sas",
+  "source_blob_sha": "63f754bb2dd28f1ae6f878a80380e908768a0898",
+  "source_commit": "f709a328b04fc0e27ab27d3389231a77a3e7c810",
+  "tier": "real_data",
+  "notes": "Author's cohort -> raw_claims -> shell -> raw_int -> raw_long chain verbatim (the MERGE/BY/RETAIN/FIRST./LAST. 90-day interval comorbidity roll-up). Self-contained simulation; no external data. Added a terminal PROC PRINT(obs=15) of raw_long and PROC FREQ of HTN/CV/CKD for observable output. autoexec sets obs=max (self-bounded at 50 patients)."
+}

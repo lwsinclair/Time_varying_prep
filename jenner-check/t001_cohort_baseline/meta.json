@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cohort_baseline",
+  "source_file": "time_varying__prep_02282026.sas",
+  "source_blob_sha": "63f754bb2dd28f1ae6f878a80380e908768a0898",
+  "source_commit": "f709a328b04fc0e27ab27d3389231a77a3e7c810",
+  "tier": "real_data",
+  "notes": "Author's 'Dataset 1' synthetic cohort generator (DO loop + seeded RAND + date constants + min()). Self-contained; no external data. Added a terminal PROC PRINT(obs=10) and PROC MEANS for observable output. autoexec sets obs=max because the simulation is self-bounded at 50 patients."
+}

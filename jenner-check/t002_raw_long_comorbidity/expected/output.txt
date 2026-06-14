@@ -1,0 +1,39 @@
+                                Per-interval comorbidity flags (carried-forward roll-up)                                
+
+  Obs  PATID  INTERVAL  HTN  RA  CV  CKD  HIV
+    1      1         0    1   1   0    1    0
+    2      1         1    1   0   1    0    0
+    3      1         2    0   0   0    0    0
+    4      2         0    1   1   1    1    0
+    5      2         1    0   0   0    0    0
+    6      3         0    1   1   1    1    0
+    7      3         1    0   0   0    0    0
+    8      4         0    0   0   0    0    0
+    9      4         1    0   0   0    0    0
+   10      4         2    1   1   0    1    0
+   11      4         3    0   0   0    0    0
+   12      4         4    0   0   0    0    0
+   13      4         5    0   0   0    0    0
+   14      4         6    0   0   0    0    0
+   15      4         7    0   0   0    0    0
+
+... 85 more observations (showing 15 of 100)
+
+                                    Comorbidity prevalence across patient-intervals                                     
+
+                                                   The FREQ Procedure
+
+HTN    Frequency    Percent
+----------------------------
+0             84     84.00
+1             16     16.00
+
+CV    Frequency    Percent
+---------------------------
+0            91     91.00
+1             9      9.00
+
+CKD    Frequency    Percent
+----------------------------
+0             91     91.00
+1              9      9.00
